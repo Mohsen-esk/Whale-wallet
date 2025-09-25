@@ -1,0 +1,7 @@
+{
+  "wallets_to_track": [
+    "0x1234567890abcdef1234567890abcdef12345678",
+    "0xabcdefabcdefabcdefabcdefabcdefabcdefabcd"
+  ],
+  "check_interval_seconds": 60
+}
