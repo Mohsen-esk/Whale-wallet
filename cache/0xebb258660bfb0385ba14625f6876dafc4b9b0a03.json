@@ -3,50 +3,50 @@
     "asset": "BTC",
     "leverage": "40x",
     "type": "LONG",
-    "pnl_amount": -1895994.01,
-    "pnl_percent": -75.98,
+    "pnl_amount": -1990494.01,
+    "pnl_percent": -79.84,
     "entry_price": 113011.6,
-    "current_price": 110905.0,
-    "timestamp": "2025-09-25T20:30:52.256202"
+    "current_price": 110790.0,
+    "timestamp": "2025-09-25T20:34:55.259856"
   },
   {
     "asset": "ETH",
     "leverage": "25x",
     "type": "LONG",
-    "pnl_amount": -1214682.22,
-    "pnl_percent": -154.23,
+    "pnl_amount": -1246182.22,
+    "pnl_percent": -158.49,
     "entry_price": 4180.73,
-    "current_price": 3937.8,
-    "timestamp": "2025-09-25T20:30:52.348230"
+    "current_price": 3930.4,
+    "timestamp": "2025-09-25T20:34:55.347450"
   },
   {
     "asset": "SOL",
     "leverage": "20x",
     "type": "LONG",
-    "pnl_amount": -703107.48,
-    "pnl_percent": -141.66,
+    "pnl_amount": -701107.48,
+    "pnl_percent": -141.23,
     "entry_price": 212.5921,
-    "current_price": 198.53,
-    "timestamp": "2025-09-25T20:30:52.445178"
+    "current_price": 198.55,
+    "timestamp": "2025-09-25T20:34:55.434815"
   },
   {
     "asset": "DOGE",
     "leverage": "10x",
     "type": "LONG",
-    "pnl_amount": -557571.85,
-    "pnl_percent": -61.47,
+    "pnl_amount": -544371.85,
+    "pnl_percent": -59.93,
     "entry_price": 0.2407,
-    "current_price": 0.2268,
-    "timestamp": "2025-09-25T20:30:52.548575"
+    "current_price": 0.2271,
+    "timestamp": "2025-09-25T20:34:55.517550"
   },
   {
     "asset": "ASTER",
     "leverage": "3x",
     "type": "LONG",
-    "pnl_amount": 486232.92,
-    "pnl_percent": 16.19,
+    "pnl_amount": 454742.92,
+    "pnl_percent": 15.2,
     "entry_price": 1.813,
-    "current_price": 1.9165,
-    "timestamp": "2025-09-25T20:30:52.648815"
+    "current_price": 1.9098,
+    "timestamp": "2025-09-25T20:34:55.603806"
   }
 ]
